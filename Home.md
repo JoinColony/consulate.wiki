@@ -1,5 +1,4 @@
 # Colony Consulate
-An ambassador program for Colony
 
 ## Overview
 We are seeking enthusiastic, energetic, and motivated individuals who are passionate about decentralisation and the future of work to become Colony ambassadors.
