@@ -114,8 +114,7 @@ For example, these could be things like:
 * Host 20 meetups
 * 50 ambassadors in Colony Consulate
 * 20 Colonies referred
-* 5000 native tokens paid out
-* etc
+* 5000 total native tokens paid out
 
 
 ## The Colony
