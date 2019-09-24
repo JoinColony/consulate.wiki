@@ -1,5 +1,6 @@
-### The Colony Consulate
+# The Colony Consulate
 Colony's Ambassador Program.
+
 ## Overview
 We are seeking enthusiastic, energetic, and motivated individuals who are passionate about decentralisation and the future of work to become Colony ambassadors.
 
@@ -7,6 +8,8 @@ The Colony Consulate is your opportunity to get involved at the ground floor lev
 
 Colony ambassadors are the backbone of our global Colony community and there are lots of ways you can get involved.
 Oh, and did we mention, there are some great perks and rewards!
+
+You can apply to join the Colony Consulate by filling out [this application form](https://share.hsforms.com/1AdswUTg1Sx6H14m5MQ0dyA2vvap).
 
 ## Responsibilities
 
