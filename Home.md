@@ -34,7 +34,7 @@ As an Ambassador, the more effort you commit, the more your ambassadorship evolv
 |Reputation-weighted rewards distributions!|✔|✔|✔|
 |Exclusive role in Discord|✔|✔|✔|
 |Access to exclusive Discord channel|✔|✔|✔|
-|Colony swag pack¹||✔|✔|
+|Colony swag pack[¹](https://github.com/JoinColony/consulate/wiki#footnotes)||✔|✔|
 |Revenue share from referred colonies|||✔|
 
 ### Referral Bonus
@@ -67,7 +67,7 @@ To progress to Emissary, you must complete 5 Envoy tasks (of the kind below).
 
 To progress to Consul, you must complete 3 Emissary tasks (of the kind below).
 
-* Mentor² an Envoy. (required)
+* Mentor[²](https://github.com/JoinColony/consulate/wiki#footnotes) an Envoy. (required)
 * Complete 3 tasks in colonies other than the Consulate
 * Create an active³ colony.
 * Write a blog post / article that mentions, and is relevant to, Colony and the Future of Work.
@@ -79,7 +79,7 @@ To progress to Consul, you must complete 3 Emissary tasks (of the kind below).
 
 To maintain Consul status, you must complete 2 tasks Consul tasks (of the kind below) per year.
 
-* Mentor² an Emissary. (required)
+* Mentor[²](https://github.com/JoinColony/consulate/wiki#footnotes) an Emissary. (required)
 * Refer a project to Colony
 * Manage a dedicated Colony Meetup group.
 * Organize a Colony Meetup.
@@ -190,7 +190,7 @@ All Colony Consulate participants agree to review and abide by both the [Terms o
 
 ***
 
-**Footnotes**
+### Footnotes
 
 1. Limited to NA and EU ambassadors.
 
