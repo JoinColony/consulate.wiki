@@ -184,4 +184,4 @@ The workflow will look something like this:
 
 ### Code of Conduct
 
-All Colony Consulate participants agree to review and abide by both the [Terms of Participation](https://github.com/JoinColony/consulate/wiki/Terms-of-Participation) and the [Code of Conduct].(https://github.com/JoinColony/consulate/wiki/Code-of-Conduct).
+All Colony Consulate participants agree to review and abide by both the [Terms of Participation](https://github.com/JoinColony/consulate/wiki/Terms-of-Participation) and the [Code of Conduct](https://github.com/JoinColony/consulate/wiki/Code-of-Conduct).
