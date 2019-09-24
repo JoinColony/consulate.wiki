@@ -7,7 +7,7 @@ We are seeking enthusiastic, energetic, and motivated individuals who are passio
 The Colony Consulate is your opportunity to get involved at the ground floor level with the thinkers, tinkerers, founders, and problem solvers of the Colony community.
 
 Colony ambassadors are the backbone of our global Colony community and there are lots of ways you can get involved.
-Oh, and did we mention, there are some great perks and rewards!
+Oh, and did we mention, there are some great [perks](https://github.com/JoinColony/consulate/wiki#perks) and [rewards](https://github.com/JoinColony/consulate/wiki#referral-bonus)!
 
 You can apply to join the Colony Consulate by filling out [this application form](https://share.hsforms.com/1AdswUTg1Sx6H14m5MQ0dyA2vvap).
 
@@ -181,3 +181,7 @@ The workflow will look something like this:
 * You are allowed to negotiate legal obligations on behalf of Colony.
 * You are entitled to get paid for your efforts (except for the tokens and reputation earned through completion of some tasks).
 * You are able to claim that you are a member of the Colony team when representing Colony.
+
+### Code of Conduct
+
+All Colony Consulate participants agree to review and abide by both the [Terms of Participation](https://github.com/JoinColony/consulate/wiki/Terms-of-Participation) and the [Code of Conduct].(https://github.com/JoinColony/consulate/wiki/Code-of-Conduct).
