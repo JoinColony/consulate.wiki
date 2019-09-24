@@ -172,6 +172,7 @@ However, initially, all tasks will be created by Colony staff.
 
 The workflow will look something like this:
 
+![](https://github.com/JoinColony/consulate/blob/master/workflow.svg)
 
 
 ### Things That Are Out of Scope
