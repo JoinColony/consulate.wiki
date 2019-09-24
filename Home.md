@@ -1,4 +1,6 @@
-# Overview
+### The Colony Consulate
+Colony's Ambassador Program.
+## Overview
 We are seeking enthusiastic, energetic, and motivated individuals who are passionate about decentralisation and the future of work to become Colony ambassadors.
 
 The Colony Consulate is your opportunity to get involved at the ground floor level with the thinkers, tinkerers, founders, and problem solvers of the Colony community.
@@ -6,7 +8,7 @@ The Colony Consulate is your opportunity to get involved at the ground floor lev
 Colony ambassadors are the backbone of our global Colony community and there are lots of ways you can get involved.
 Oh, and did we mention, there are some great perks and rewards!
 
-# Responsibilities
+## Responsibilities
 
 Colony ambassadors are responsible for things like:
 
@@ -17,11 +19,11 @@ Colony ambassadors are responsible for things like:
 
 Want to contribute in other ways? Let us know, we’re always open to new ideas.
 
-# Details
+## Details
 
 As an Ambassador, the more effort you commit, the more your ambassadorship evolves; from Envoy, to Emissary, to Consul. 
 
-## Perks
+### Perks
 
 ||Envoy|Emissary|Consul|
 |-|-|-|-|
@@ -32,21 +34,21 @@ As an Ambassador, the more effort you commit, the more your ambassadorship evolv
 |Colony swag pack||✔|✔|
 |Revenue share from referred colonies|||✔|
 
-## Referral Bonus
+### Referral Bonus
 
 Colony Consuls have the opportunity to share in the fees collected from the colonies that they refer.
 
 After successfully helping a project to launch a colony, the Consul can earn up to forty percent (40%) of the ETH and DAI collected in fees from that colony during its first three (3) months.
 
-## We’ll buy the beer 🍻
+### We’ll buy the beer 🍻
 
 Running a colony meetup? Awesome!
 
 The Colony Consulate will cover the pre-approved cost of beer, food, and other reasonable expenses.
 
-## Levels
+### Levels
 
-### 1. Envoy
+#### 1. Envoy
 
 To progress to Emissary, you must complete 5 Envoy tasks (of the kind below).
 
@@ -58,7 +60,7 @@ To progress to Emissary, you must complete 5 Envoy tasks (of the kind below).
 * Attend a Colony Meetup.
 * Answer a community question in the Colony Discord or Help Center.
 
-### 2. Emissary
+#### 2. Emissary
 
 To progress to Consul, you must complete 3 Emissary tasks (of the kind below).
 
@@ -70,7 +72,7 @@ To progress to Consul, you must complete 3 Emissary tasks (of the kind below).
 * Manage a dedicated local social channel 
 * Answer three community questions in the Colony Discord or Help Center.
 
-### 3. Consul
+#### 3. Consul
 
 To maintain Consul status, you must complete 2 tasks Consul tasks (of the kind below) per year.
 
@@ -80,7 +82,7 @@ To maintain Consul status, you must complete 2 tasks Consul tasks (of the kind b
 * Organize a Colony Meetup.
 * Speak about Colony at an industry event.
 
-## Community Levelups!
+### Community Levelups!
 All native tokens paid out by the colony will earn experience points (XP) towards leveling up the community.
 
 The reward for each successive levelup is the triggering of a rewards distribution; which allows all reputation holders to claim a relative portion of the rewards distribution based on their total reputation and native tokens.
@@ -113,17 +115,17 @@ For example, these could be things like:
 * etc
 
 
-# The Colony
+## The Colony
 
-## Name:
+### Name:
 
 The Colony Consulate
 
-## URL/ENS Domain:
+### URL/ENS Domain:
 
 `consulate.colony.joincolony.eth`
 
-## Native Token
+### Native Token
 
 **Name:** Esteem
 
@@ -131,12 +133,12 @@ The Colony Consulate
 
 **Logo:**
 
-# Reputation
+## Reputation
 ## How to Earn Reputation in this colony:
 
 By completing approved tasks for the colony
 
-## Function of Reputation in this colony:
+### Function of Reputation in this colony:
 
 Initially, reputation will serve as a social metric lending weight to the opinions and voices of colony ambassadors.
 
@@ -144,7 +146,7 @@ As Colony enables new reputation based features, the Colony Consulate may choose
 
 This could be things like reputation mediated governance, rewards distributions
 
-# Domains
+## Domains
 ```
 Root domain
  ↳ Envoy
@@ -159,8 +161,8 @@ When DLF/DLP is released, we will try giving ambassadors some more autonomy.
 This may look something like the giving each ambassador the administration permission in their level, the funding and arbitration permissions in the level below.
 
 
-# Guidelines
-## Task workflow
+## Guidelines
+### Task workflow
 
 In future, when DLF/DLP has been released, ambassadors will have some autonomy in creating tasks.
 
@@ -170,7 +172,7 @@ The workflow will look something like this:
 
 
 
-## Things That Are Out of Scope
+### Things That Are Out of Scope
 
 * Being a Colony Ambassador does NOT mean:
 * You become an employee or enter into any other formal relationship with Colony or the entities supporting it.
