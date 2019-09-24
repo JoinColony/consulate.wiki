@@ -34,7 +34,7 @@ As an Ambassador, the more effort you commit, the more your ambassadorship evolv
 |Reputation-weighted rewards distributions!|✔|✔|✔|
 |Exclusive role in Discord|✔|✔|✔|
 |Access to exclusive Discord channel|✔|✔|✔|
-|Colony swag pack||✔|✔|
+|Colony swag pack¹||✔|✔|
 |Revenue share from referred colonies|||✔|
 
 ### Referral Bonus
@@ -67,9 +67,9 @@ To progress to Emissary, you must complete 5 Envoy tasks (of the kind below).
 
 To progress to Consul, you must complete 3 Emissary tasks (of the kind below).
 
-* Mentor an Envoy. (required)
+* Mentor² an Envoy. (required)
 * Complete 3 tasks in colonies other than the Consulate
-* Create an active colony.
+* Create an active³ colony.
 * Write a blog post / article that mentions, and is relevant to, Colony and the Future of Work.
 * Post a photo wearing Colony swag.
 * Manage a dedicated local social channel 
@@ -79,7 +79,7 @@ To progress to Consul, you must complete 3 Emissary tasks (of the kind below).
 
 To maintain Consul status, you must complete 2 tasks Consul tasks (of the kind below) per year.
 
-* Mentor an Emissary. (required)
+* Mentor² an Emissary. (required)
 * Refer a project to Colony
 * Manage a dedicated Colony Meetup group.
 * Organize a Colony Meetup.
@@ -186,3 +186,14 @@ The workflow will look something like this:
 ### Code of Conduct
 
 All Colony Consulate participants agree to review and abide by both the [Terms of Participation](https://github.com/JoinColony/consulate/wiki/Terms-of-Participation) and the [Code of Conduct](https://github.com/JoinColony/consulate/wiki/Code-of-Conduct).
+
+
+***
+
+**Footnotes**
+
+1. Limited to NA and EU ambassadors.
+
+2. Mentoring is loosely defined as helping another ambassador achieve their tasks. This might be things like reviewing blog posts prior to publishing, giving feedback on feature requests / bug reports, helping them find resources or set up an event, and generally making them feel welcome in the Consulate.
+
+3. Whether or not a colony is considered active is at the sole discretion of the Colony staff. Taking into account things like the number of members, the volume and frequency of trasks, and the meaningfulness of the tasks.
