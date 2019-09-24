@@ -57,7 +57,7 @@ To progress to Emissary, you must complete 5 Envoy tasks (of the kind below).
 
 * Complete a task in a colony other than the Consulate. (required)
 * Post a feature request and/or bug report in the Colony feedback portal.
-* Engage with @JoinColony on Twitter.
+* Engage with [@JoinColony](https://twitter.com/JoinColony) on Twitter.
 * Refer a new Envoy.
 * Creative use of Colony branding (video, art, etc).
 * Attend a Colony Meetup.
