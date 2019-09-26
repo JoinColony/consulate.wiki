@@ -86,9 +86,9 @@ To maintain Consul status, you must complete 2 tasks Consul tasks (of the kind b
 * Speak about Colony at an industry event.
 
 ### Community Levelups!
-All native tokens paid out by the colony will earn experience points (XP) towards leveling up the community.
+All Esteem tokens paid out by the colony will earn experience points (XP) towards leveling up the community.
 
-The reward for each successive levelup is the triggering of a rewards distribution; which allows all reputation holders to claim a relative portion of the rewards distribution based on their total reputation and native tokens.
+The reward for each successive levelup is the triggering of a rewards distribution; which allows all reputation holders to claim a relative portion of the rewards distribution based on their total reputation and esteem tokens.
 
 After each rewards distribution is complete, the colony will deposit enough DAI so that the total DAI in the rewards pot is at least equal to the total amount of XP needed to reach the next level.
 
@@ -114,7 +114,7 @@ For example, these could be things like:
 * Host 20 meetups
 * 50 ambassadors in Colony Consulate
 * 20 Colonies referred
-* 5000 total native tokens paid out
+* 5000 total Esteem tokens paid out
 
 
 ## The Colony
