@@ -1,5 +1,5 @@
 # The Colony Consulate
-Colony's Ambassador Program.
+[Colony's](https://colony.io) Ambassador Program.
 
 ## Overview
 We are seeking enthusiastic, energetic, and motivated individuals who are passionate about decentralisation and the future of work to become Colony ambassadors.
