@@ -29,7 +29,7 @@ As an Ambassador, the more effort you commit, the more your ambassadorship evolv
 ### Perks
 
 ||Envoy|Emissary|Consul|
-|-|-|-|-|
+|:-|:-:|:-:|:-:|
 |Earn reputation and rewards|✔|✔|✔|
 |Reputation-weighted rewards distributions!|✔|✔|✔|
 |Exclusive role in Discord|✔|✔|✔|
