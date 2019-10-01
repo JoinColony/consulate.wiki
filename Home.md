@@ -31,7 +31,7 @@ As an Ambassador, the more effort you commit, the more your ambassadorship evolv
 ||Envoy|Emissary|Consul|
 |:-|:-:|:-:|:-:|
 |Earn reputation and rewards|✔|✔|✔|
-|Reputation-weighted rewards distributions!|✔|✔|✔|
+|Reputation-weighted rewards distributions! (coming soon)|✔|✔|✔|
 |Exclusive role in Discord|✔|✔|✔|
 |Access to exclusive Discord channel|✔|✔|✔|
 |Colony swag pack[¹](https://github.com/JoinColony/consulate/wiki#footnotes)||✔|✔|
