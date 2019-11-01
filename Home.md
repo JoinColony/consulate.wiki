@@ -68,12 +68,10 @@ To progress to Emissary, you must complete 5 Envoy tasks (of the kind below).
 To progress to Consul, you must complete 3 Emissary tasks (of the kind below).
 
 * Mentor[²](https://github.com/JoinColony/consulate/wiki#footnotes) an Envoy. (required)
-* Complete 3 tasks in colonies other than the Consulate
 * Create an active³ colony.
 * Write a blog post / article that mentions, and is relevant to, Colony and the Future of Work.
 * Post a photo wearing Colony swag.
 * Manage a dedicated local social channel 
-* Answer three community questions in the Colony Discord or Help Center.
 
 #### 3. Consul
 
