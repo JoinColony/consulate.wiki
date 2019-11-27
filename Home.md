@@ -174,6 +174,7 @@ The workflow will look something like this:
 
 ![](https://github.com/JoinColony/consulate/blob/master/workflow.svg)
 
+Task templates can be found [here](https://clny.io/2OqJRnS).
 
 ### Things That Are Out of Scope
 
