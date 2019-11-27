@@ -122,7 +122,9 @@ For example, these could be things like:
 The Colony Consulate
 
 ### URL/ENS Domain:
+
 `colony.io/colony/consulate`
+
 `consulate.colony.joincolony.eth`
 
 ### Native Token
