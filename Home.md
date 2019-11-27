@@ -122,7 +122,7 @@ For example, these could be things like:
 The Colony Consulate
 
 ### URL/ENS Domain:
-
+`colony.io/colony/consulate`
 `consulate.colony.joincolony.eth`
 
 ### Native Token
@@ -131,7 +131,7 @@ The Colony Consulate
 
 **Symbol:** ESTM
 
-**Logo:**
+**Address:** `0x00189b156fDe4484911b5325112C6c1F9c55f47b`
 
 ## Reputation
 ## How to Earn Reputation in this colony:
