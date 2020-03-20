@@ -1,8 +1,8 @@
 # The Colony Consulate
-[Colony's](https://colony.io) Ambassador Program.
+The [Betacolony's](https://colony.io/colony/beta) Ambassador Program.
 
 ## Overview
-We are seeking enthusiastic, energetic, and motivated individuals who are passionate about decentralisation and the future of work to become Colony ambassadors.
+We are seeking enthusiastic, energetic, and motivated individuals who are passionate about decentralization and the future of work to become Colony ambassadors.
 
 The Colony Consulate is your opportunity to get involved at the ground floor level with the thinkers, tinkerers, founders, and problem solvers of the Colony community.
 
@@ -83,98 +83,15 @@ To maintain Consul status, you must complete 2 tasks Consul tasks (of the kind b
 * Organize a Colony Meetup.
 * Speak about Colony at an industry event.
 
-### Community Levelups!
-All Esteem tokens paid out by the colony will earn experience points (XP) towards leveling up the community.
-
-The reward for each successive levelup is the triggering of a rewards distribution; which allows all reputation holders to claim a relative portion of the rewards distribution based on their total reputation and esteem tokens.
-
-After each rewards distribution is complete, the colony will deposit enough DAI so that the total DAI in the rewards pot is at least equal to the total amount of XP needed to reach the next level.
-
-|Level|XP Needed|Total XP|
-|-:|-:|-:|
-|1|1,000|1,000|
-|2|2,000|3,000|
-|3|3,000|6,000|
-|4|4,000|10,000|
-|5|5,000|15,000|
-|6|6,000|21,000|
-|7|7,000|28,000|
-|8|8,000|36,000|
-|9|9,000|45,000|
-|10|10,000|55,000|
-
-Further level requirements will be calculated using this formula: `tn = (n)*(n+1)/2*1000`
-
-In addition to the regular community XP earned by completing tasks, the Consulate will set periodic goals that will earn the community bonus XP.
-
-For example, these could be things like:
-
-* Host 20 meetups
-* 50 ambassadors in Colony Consulate
-* 20 Colonies referred
-* 5000 total Esteem tokens paid out
-
-
-## The Colony
-
-### Name:
-
-The Colony Consulate
-
-### URL/ENS Domain:
-
-`colony.io/colony/consulate`
-
-`consulate.colony.joincolony.eth`
-
-### Native Token
-
-**Name:** Esteem
-
-**Symbol:** ESTM
-
-**Address:** `0x00189b156fDe4484911b5325112C6c1F9c55f47b`
-
-## Reputation
-## How to Earn Reputation in this colony:
-
-By completing approved tasks for the colony
-
-### Function of Reputation in this colony:
-
-Initially, reputation will serve as a social metric lending weight to the opinions and voices of colony ambassadors.
-
-As Colony enables new reputation based features, the Colony Consulate may choose to enable some of the features in order to expand the function of its reputation.
-
-This could be things like reputation mediated governance, rewards distributions
-
-## Domains
-```
-Root domain
- ↳ Envoy
- ↳ Emissary
- ↳ Consul
-```
-
-Initially, only Colony staff will be given admin permissions in the colony.
-
-When DLF/DLP is released, we will try giving ambassadors some more autonomy.
-
-This may look something like the giving each ambassador the administration permission in their level, the funding and arbitration permissions in the level below.
-
 
 ## Guidelines
 ### Task workflow
 
-In future, when DLF/DLP has been released, ambassadors will have some autonomy in creating tasks.
+In future, when DLF/DLP has been released, ambassadors will have some autonomy in creating their own tasks.
 
 However, initially, all tasks will be created by Colony staff.
 
-The workflow will look something like this:
-
-![](https://github.com/JoinColony/consulate/blob/master/workflow.svg)
-
-Task templates can be found [here](https://clny.io/2OqJRnS).
+If you would like to take on some work outside of the Consulate program, please make a suggestion in the Suggestions tab of the Betacolony.
 
 ### Things That Are Out of Scope
 
